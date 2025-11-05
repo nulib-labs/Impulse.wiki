@@ -17,6 +17,5 @@ Here are the capital-T Truths under which I/we write this software:
 3. A novice-level understanding of [MongoDB](https://www.mongodb.com/)
 4. A willingness to try and fail at these things.
 
-If you want to learn more about the software, refer to the [overview](/overview.md).
-If you want to just get started, refer to the [quickstart](/quickstart.md)
-
+If you want to learn more about the software, refer to the [overview](overview.md).
+If you want to just get started, refer to the [quickstart](quickstart.md)
