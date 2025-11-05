@@ -19,3 +19,5 @@ Here are the capital-T Truths under which I/we write this software:
 
 If you want to learn more about the software, refer to the [overview](overview.md).
 If you want to just get started, refer to the [quickstart](quickstart.md)
+
+![Architecture Overview](./architecture-overview.svg)
